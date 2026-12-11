@@ -1,6 +1,8 @@
 module github.com/vinq1911/nonchalant
 
-go 1.25
+go 1.26.0
+
+toolchain go1.26.12
 
 require (
 	github.com/gorilla/websocket v1.5.3
@@ -17,6 +19,6 @@ require (
 	github.com/prometheus/common v0.66.1 // indirect
 	github.com/prometheus/procfs v0.16.1 // indirect
 	go.yaml.in/yaml/v2 v2.4.2 // indirect
-	golang.org/x/sys v0.35.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	google.golang.org/protobuf v1.36.8 // indirect
 )
