@@ -56,7 +56,9 @@ jobs:
 
   e2e:
     name: e2e (Playwright)
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest is now 26.04, which Playwright 1.59 cannot install
+    # browsers/deps for. Drop the pin once the Playwright version supports it.
+    runs-on: ubuntu-24.04
     needs: check
     defaults:
       run:

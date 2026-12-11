@@ -150,9 +150,10 @@ func (s *Server) Start(cfg *config.Config) error {
 		return fmt.Errorf("RTMP server listen: %w", err)
 	}
 	go func() {
-		if err := s.rtmpServer.Accept(); err != nil {
-			log.Printf("RTMP accept loop exited: %v", err)
-		}
+		// Accept only ever returns a non-nil error (the accept loop runs until
+		// the listener fails or is closed), so log it unconditionally.
+		err := s.rtmpServer.Accept()
+		log.Printf("RTMP accept loop exited: %v", err)
 	}()
 
 	// Start HTTP server (blocks)
