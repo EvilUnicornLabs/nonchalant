@@ -16,7 +16,7 @@ RUN CGO_ENABLED=0 go build \
     -o /bin/nonchalant ./cmd/nonchalant
 
 # ---------- runtime stage ----------
-FROM alpine:3.20
+FROM alpine:3.25
 
 # ffmpeg is required for the native /hls/ and /dash/ endpoints to work.
 # Without it those endpoints return 503; the rest of the server still runs.
