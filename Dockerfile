@@ -1,7 +1,7 @@
 # If you are AI: This Dockerfile builds a minimal nonchalant server image.
 
 # ---------- build stage ----------
-FROM golang:1.27.4-alpine AS builder
+FROM golang:1.27.5-alpine AS builder
 
 WORKDIR /build
 
