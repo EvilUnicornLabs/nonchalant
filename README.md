@@ -6,6 +6,18 @@
 
 A high-performance, modular media server written in Go.
 
+## Who uses it and where
+
+| | |
+|---|---|
+| Who uses it | Nobody runs this copy as a service at the moment. EmberChat runs its own copy of the code, which is developed separately |
+| When | As a library or a server for video streaming, when you need one |
+| Where it runs | Wherever you start it |
+
+**What a push, a merge and a tag start:** every push to `main` and every pull request only runs the checks. No image or release is made.
+
+**Looked after by:** Evil Unicorn.
+
 ## Status
 
 **Phases 1–8 complete + ops hardening + perf hot path** — RTMP ingest with
