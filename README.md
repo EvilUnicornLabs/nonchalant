@@ -6,6 +6,18 @@
 
 A high-performance, modular media server written in Go.
 
+## Who uses it and where
+
+| | |
+|---|---|
+| Who uses it | Anyone who needs a media server, or wants to embed one in a Go program |
+| When | As a library or a server for video streaming, when you need one |
+| Where it runs | Wherever you start it |
+
+**What a push, a merge and a tag start:** every push to `main` and every pull request only runs the checks. No image or release is made.
+
+**Looked after by:** Evil Unicorn.
+
 ## Status
 
 **Phases 1–8 complete + ops hardening + perf hot path** — RTMP ingest with
